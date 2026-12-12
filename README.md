@@ -5,6 +5,8 @@ snapshot of nodes and pods, applies the scheduler's filters, scores the nodes
 with least-allocated, and prints the decision — or the reason every node was
 rejected.
 
+![drydock report](docs/demo.png)
+
 ```console
 $ drydock --from examples/capture.json
 Scheduler simulation — examples/capture.json
